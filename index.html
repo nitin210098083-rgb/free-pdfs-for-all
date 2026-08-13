@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Free PDFs for All</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">
+            📚 Free PDFs for All
+        </div>
+    </header>
+
+    <section class="hero">
+
+        <h1>Study. Learn. Grow.</h1>
+
+        <p>
+            Free and legal study material for every student.
+        </p>
+
+        <input
+            type="text"
+            class="search-box"
+            placeholder="🔍 Search for books, subjects or classes..."
+        >
+
+    </section>
+
+    <section class="classes">
+
+        <h2>Choose Your Class</h2>
+
+        <div class="class-container">
+
+            <button class="class-card">Class 1</button>
+            <button class="class-card">Class 2</button>
+            <button class="class-card">Class 3</button>
+            <button class="class-card">Class 4</button>
+            <button class="class-card">Class 5</button>
+            <button class="class-card">Class 6</button>
+            <button class="class-card">Class 7</button>
+            <button class="class-card">Class 8</button>
+            <button class="class-card">Class 9</button>
+            <button class="class-card">Class 10</button>
+            <button class="class-card">Class 11</button>
+            <button class="class-card">Class 12</button>
+
+        </div>
+        
+
+    </section>
+
+    <section class="subjects" id="subjects">
+
+    <h2 id="selected-class">Choose a Class</h2>
+
+    <div class="subject-container" id="subject-container">
+
+    </div>
+
+</section>
+
+<section class="books" id="books">
+
+    <h2 id="selected-subject">Books</h2>
+
+    <div class="book-container" id="book-container">
+
+    </div>
+
+</section>
+<section class="chapters" id="chapters" style="display: none;">
+    
+</section>
+
+    <button class="back-button" id="back-to-books">
+        ← Back to Books
+    </button>
+
+    <h2 id="chapter-title">Chapters</h2>
+
+    <div class="chapter-container" id="chapter-container">
+    </div>
+
+</section>
+
+<section class="reader" id="reader" style="display: none;">
+
+</section>
+
+    <h2 id="reader-title">Book Reader</h2>
+
+    <p id="reader-info">
+        Select a book to start reading.
+    </p>
+
+    <iframe
+        id="pdf-viewer"
+        class="pdf-viewer"
+        src=""
+        title="PDF Reader">
+    </iframe>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
